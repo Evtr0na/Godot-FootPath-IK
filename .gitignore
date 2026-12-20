@@ -1,0 +1,23 @@
+# Godot local state and credentials
+.godot/
+.import/
+export_credentials.cfg
+*.tmp
+*.translation
+.env
+.env.*
+
+# Local captures and builds
+captures/*.png
+/build/
+/dist/
+*.pck
+*.exe
+*.zip
+*.mp4
+*.avi
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.idea/
