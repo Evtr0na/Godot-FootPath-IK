@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://predictive/lab.tscn" id="1"]
+
+[node name="DynamicLab" instance=ExtResource("1")]
+turns = true
+dynamic_course = true
